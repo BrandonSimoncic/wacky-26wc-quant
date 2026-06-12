@@ -1,0 +1,12 @@
+Will a team from Group A win the 2026 Men's FIFA World Cup? | subtitle: Group A
+Will a team from Group B win the 2026 Men's FIFA World Cup? | subtitle: Group B
+Will a team from Group C win the 2026 Men's FIFA World Cup? | subtitle: Group C
+Will a team from Group D win the 2026 Men's FIFA World Cup? | subtitle: Group D
+Will a team from Group E win the 2026 Men's FIFA World Cup? | subtitle: Group E
+Will a team from Group F win the 2026 Men's FIFA World Cup? | subtitle: Group F
+Will a team from Group G win the 2026 Men's FIFA World Cup? | subtitle: Group G
+Will a team from Group H win the 2026 Men's FIFA World Cup? | subtitle: Group H
+Will a team from Group I win the 2026 Men's FIFA World Cup? | subtitle: Group I
+Will a team from Group J win the 2026 Men's FIFA World Cup? | subtitle: Group J
+Will a team from Group K win the 2026 Men's FIFA World Cup? | subtitle: Group K
+Will a team from Group L win the 2026 Men's FIFA World Cup? | subtitle: Group L

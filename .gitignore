@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Tool caches and test artifacts
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# /spec worktrees
+.worktrees/
+
+# sx installs to all detected clients — keep these out of version control
+.cursor/
+.gemini/

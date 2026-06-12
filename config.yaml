@@ -1,0 +1,29 @@
+# wc26-top8 configuration — ensemble weights, simulation count, knockout coin-flip params.
+# P_final(reach QF) = sim_weight * P_sim + kalshi_weight * P_kalshi
+ensemble:
+  sim_weight: 0.6
+  kalshi_weight: 0.4
+
+simulation:
+  n_sims: 20000
+
+knockout:
+  # Extra-time / shootout resolved with an Elo-weighted coin flip:
+  #   p = coin_flip_base + elo_diff / elo_scale, clipped to `clip`
+  coin_flip_base: 0.5
+  elo_scale: 4000
+  clip: [0.35, 0.65]
+
+# Outlier alpha signals (Part 2): per-team Elo offset applied to effective Elo in
+# the pairwise probability cache. alpha_elo_offset = clip(sum(w_i * s_i), ±cap_elo).
+# Signals are scaled to [-1, 1] (diaspora: [0, 1], positive-only crowd bonus;
+# forced to 0 for hosts USA/Mexico/Canada by user decision).
+alpha:
+  enabled: true
+  cap_elo: 50            # max |total offset| per team (half of Elo home adv H=100)
+  weights:               # Elo points per unit of scaled signal
+    fifa_political_edge: 10
+    ref_bias_edge: 10
+    fatigue: 15
+    travel: 10
+    diaspora: 15

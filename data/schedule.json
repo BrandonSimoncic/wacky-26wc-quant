@@ -1,0 +1,1012 @@
+{
+  "matches": [
+    {
+      "match_num": 1,
+      "round": "group",
+      "group": "A",
+      "home": "Mexico",
+      "away": "South Africa",
+      "kickoff_utc": "2026-06-11T19:00:00Z",
+      "venue": "Estadio Azteca",
+      "host_city": "Mexico City"
+    },
+    {
+      "match_num": 2,
+      "round": "group",
+      "group": "A",
+      "home": "Korea Republic",
+      "away": "Czechia",
+      "kickoff_utc": "2026-06-12T02:00:00Z",
+      "venue": "Estadio Akron",
+      "host_city": "Zapopan"
+    },
+    {
+      "match_num": 3,
+      "round": "group",
+      "group": "B",
+      "home": "Canada",
+      "away": "Bosnia and Herzegovina",
+      "kickoff_utc": "2026-06-12T19:00:00Z",
+      "venue": "BMO Field",
+      "host_city": "Toronto"
+    },
+    {
+      "match_num": 4,
+      "round": "group",
+      "group": "D",
+      "home": "USA",
+      "away": "Paraguay",
+      "kickoff_utc": "2026-06-13T01:00:00Z",
+      "venue": "SoFi Stadium",
+      "host_city": "Inglewood"
+    },
+    {
+      "match_num": 5,
+      "round": "group",
+      "group": "C",
+      "home": "Haiti",
+      "away": "Scotland",
+      "kickoff_utc": "2026-06-14T01:00:00Z",
+      "venue": "Gillette Stadium",
+      "host_city": "Foxborough"
+    },
+    {
+      "match_num": 6,
+      "round": "group",
+      "group": "D",
+      "home": "Australia",
+      "away": "Türkiye",
+      "kickoff_utc": "2026-06-14T04:00:00Z",
+      "venue": "BC Place",
+      "host_city": "Vancouver"
+    },
+    {
+      "match_num": 7,
+      "round": "group",
+      "group": "C",
+      "home": "Brazil",
+      "away": "Morocco",
+      "kickoff_utc": "2026-06-13T22:00:00Z",
+      "venue": "MetLife Stadium",
+      "host_city": "East Rutherford"
+    },
+    {
+      "match_num": 8,
+      "round": "group",
+      "group": "B",
+      "home": "Qatar",
+      "away": "Switzerland",
+      "kickoff_utc": "2026-06-13T19:00:00Z",
+      "venue": "Levi's Stadium",
+      "host_city": "Santa Clara"
+    },
+    {
+      "match_num": 9,
+      "round": "group",
+      "group": "E",
+      "home": "Côte d'Ivoire",
+      "away": "Ecuador",
+      "kickoff_utc": "2026-06-14T23:00:00Z",
+      "venue": "Lincoln Financial Field",
+      "host_city": "Philadelphia"
+    },
+    {
+      "match_num": 10,
+      "round": "group",
+      "group": "E",
+      "home": "Germany",
+      "away": "Curaçao",
+      "kickoff_utc": "2026-06-14T17:00:00Z",
+      "venue": "NRG Stadium",
+      "host_city": "Houston"
+    },
+    {
+      "match_num": 11,
+      "round": "group",
+      "group": "F",
+      "home": "Netherlands",
+      "away": "Japan",
+      "kickoff_utc": "2026-06-14T20:00:00Z",
+      "venue": "AT&T Stadium",
+      "host_city": "Arlington"
+    },
+    {
+      "match_num": 12,
+      "round": "group",
+      "group": "F",
+      "home": "Sweden",
+      "away": "Tunisia",
+      "kickoff_utc": "2026-06-15T02:00:00Z",
+      "venue": "Estadio BBVA",
+      "host_city": "Guadalupe"
+    },
+    {
+      "match_num": 13,
+      "round": "group",
+      "group": "H",
+      "home": "Saudi Arabia",
+      "away": "Uruguay",
+      "kickoff_utc": "2026-06-15T22:00:00Z",
+      "venue": "Hard Rock Stadium",
+      "host_city": "Miami Gardens"
+    },
+    {
+      "match_num": 14,
+      "round": "group",
+      "group": "H",
+      "home": "Spain",
+      "away": "Cabo Verde",
+      "kickoff_utc": "2026-06-15T16:00:00Z",
+      "venue": "Mercedes-Benz Stadium",
+      "host_city": "Atlanta"
+    },
+    {
+      "match_num": 15,
+      "round": "group",
+      "group": "G",
+      "home": "IR Iran",
+      "away": "New Zealand",
+      "kickoff_utc": "2026-06-16T01:00:00Z",
+      "venue": "SoFi Stadium",
+      "host_city": "Inglewood"
+    },
+    {
+      "match_num": 16,
+      "round": "group",
+      "group": "G",
+      "home": "Belgium",
+      "away": "Egypt",
+      "kickoff_utc": "2026-06-15T19:00:00Z",
+      "venue": "Lumen Field",
+      "host_city": "Seattle"
+    },
+    {
+      "match_num": 17,
+      "round": "group",
+      "group": "I",
+      "home": "France",
+      "away": "Senegal",
+      "kickoff_utc": "2026-06-16T19:00:00Z",
+      "venue": "MetLife Stadium",
+      "host_city": "East Rutherford"
+    },
+    {
+      "match_num": 18,
+      "round": "group",
+      "group": "I",
+      "home": "Iraq",
+      "away": "Norway",
+      "kickoff_utc": "2026-06-16T22:00:00Z",
+      "venue": "Gillette Stadium",
+      "host_city": "Foxborough"
+    },
+    {
+      "match_num": 19,
+      "round": "group",
+      "group": "J",
+      "home": "Argentina",
+      "away": "Algeria",
+      "kickoff_utc": "2026-06-17T01:00:00Z",
+      "venue": "Arrowhead Stadium",
+      "host_city": "Kansas City"
+    },
+    {
+      "match_num": 20,
+      "round": "group",
+      "group": "J",
+      "home": "Austria",
+      "away": "Jordan",
+      "kickoff_utc": "2026-06-17T04:00:00Z",
+      "venue": "Levi's Stadium",
+      "host_city": "Santa Clara"
+    },
+    {
+      "match_num": 21,
+      "round": "group",
+      "group": "L",
+      "home": "Ghana",
+      "away": "Panama",
+      "kickoff_utc": "2026-06-17T23:00:00Z",
+      "venue": "Toronto Stadium",
+      "host_city": "Toronto"
+    },
+    {
+      "match_num": 22,
+      "round": "group",
+      "group": "L",
+      "home": "England",
+      "away": "Croatia",
+      "kickoff_utc": "2026-06-17T20:00:00Z",
+      "venue": "AT&T Stadium",
+      "host_city": "Arlington"
+    },
+    {
+      "match_num": 23,
+      "round": "group",
+      "group": "K",
+      "home": "Portugal",
+      "away": "DR Congo",
+      "kickoff_utc": "2026-06-17T17:00:00Z",
+      "venue": "NRG Stadium",
+      "host_city": "Houston"
+    },
+    {
+      "match_num": 24,
+      "round": "group",
+      "group": "K",
+      "home": "Uzbekistan",
+      "away": "Colombia",
+      "kickoff_utc": "2026-06-18T02:00:00Z",
+      "venue": "Estadio Azteca",
+      "host_city": "Mexico City"
+    },
+    {
+      "match_num": 25,
+      "round": "group",
+      "group": "A",
+      "home": "Czechia",
+      "away": "South Africa",
+      "kickoff_utc": "2026-06-18T16:00:00Z",
+      "venue": "Mercedes-Benz Stadium",
+      "host_city": "Atlanta"
+    },
+    {
+      "match_num": 26,
+      "round": "group",
+      "group": "B",
+      "home": "Switzerland",
+      "away": "Bosnia and Herzegovina",
+      "kickoff_utc": "2026-06-18T19:00:00Z",
+      "venue": "SoFi Stadium",
+      "host_city": "Inglewood"
+    },
+    {
+      "match_num": 27,
+      "round": "group",
+      "group": "B",
+      "home": "Canada",
+      "away": "Qatar",
+      "kickoff_utc": "2026-06-18T22:00:00Z",
+      "venue": "BC Place",
+      "host_city": "Vancouver"
+    },
+    {
+      "match_num": 28,
+      "round": "group",
+      "group": "A",
+      "home": "Mexico",
+      "away": "Korea Republic",
+      "kickoff_utc": "2026-06-19T01:00:00Z",
+      "venue": "Estadio Akron",
+      "host_city": "Zapopan"
+    },
+    {
+      "match_num": 29,
+      "round": "group",
+      "group": "C",
+      "home": "Brazil",
+      "away": "Haiti",
+      "kickoff_utc": "2026-06-20T00:30:00Z",
+      "venue": "Lincoln Financial Field",
+      "host_city": "Philadelphia"
+    },
+    {
+      "match_num": 30,
+      "round": "group",
+      "group": "C",
+      "home": "Scotland",
+      "away": "Morocco",
+      "kickoff_utc": "2026-06-19T22:00:00Z",
+      "venue": "Gillette Stadium",
+      "host_city": "Foxborough"
+    },
+    {
+      "match_num": 31,
+      "round": "group",
+      "group": "D",
+      "home": "Türkiye",
+      "away": "Paraguay",
+      "kickoff_utc": "2026-06-20T03:00:00Z",
+      "venue": "Levi's Stadium",
+      "host_city": "Santa Clara"
+    },
+    {
+      "match_num": 32,
+      "round": "group",
+      "group": "D",
+      "home": "USA",
+      "away": "Australia",
+      "kickoff_utc": "2026-06-19T19:00:00Z",
+      "venue": "Lumen Field",
+      "host_city": "Seattle"
+    },
+    {
+      "match_num": 33,
+      "round": "group",
+      "group": "E",
+      "home": "Germany",
+      "away": "Côte d'Ivoire",
+      "kickoff_utc": "2026-06-20T20:00:00Z",
+      "venue": "BMO Field",
+      "host_city": "Toronto"
+    },
+    {
+      "match_num": 34,
+      "round": "group",
+      "group": "E",
+      "home": "Ecuador",
+      "away": "Curaçao",
+      "kickoff_utc": "2026-06-21T00:00:00Z",
+      "venue": "Arrowhead Stadium",
+      "host_city": "Kansas City"
+    },
+    {
+      "match_num": 35,
+      "round": "group",
+      "group": "F",
+      "home": "Netherlands",
+      "away": "Sweden",
+      "kickoff_utc": "2026-06-20T17:00:00Z",
+      "venue": "NRG Stadium",
+      "host_city": "Houston"
+    },
+    {
+      "match_num": 36,
+      "round": "group",
+      "group": "F",
+      "home": "Tunisia",
+      "away": "Japan",
+      "kickoff_utc": "2026-06-21T04:00:00Z",
+      "venue": "Estadio BBVA",
+      "host_city": "Guadalupe"
+    },
+    {
+      "match_num": 37,
+      "round": "group",
+      "group": "H",
+      "home": "Uruguay",
+      "away": "Cabo Verde",
+      "kickoff_utc": "2026-06-21T22:00:00Z",
+      "venue": "Hard Rock Stadium",
+      "host_city": "Miami Gardens"
+    },
+    {
+      "match_num": 38,
+      "round": "group",
+      "group": "H",
+      "home": "Spain",
+      "away": "Saudi Arabia",
+      "kickoff_utc": "2026-06-21T16:00:00Z",
+      "venue": "Mercedes-Benz Stadium",
+      "host_city": "Atlanta"
+    },
+    {
+      "match_num": 39,
+      "round": "group",
+      "group": "G",
+      "home": "Belgium",
+      "away": "IR Iran",
+      "kickoff_utc": "2026-06-21T19:00:00Z",
+      "venue": "SoFi Stadium",
+      "host_city": "Inglewood"
+    },
+    {
+      "match_num": 40,
+      "round": "group",
+      "group": "G",
+      "home": "New Zealand",
+      "away": "Egypt",
+      "kickoff_utc": "2026-06-22T01:00:00Z",
+      "venue": "BC Place",
+      "host_city": "Vancouver"
+    },
+    {
+      "match_num": 41,
+      "round": "group",
+      "group": "I",
+      "home": "Norway",
+      "away": "Senegal",
+      "kickoff_utc": "2026-06-23T00:00:00Z",
+      "venue": "MetLife Stadium",
+      "host_city": "East Rutherford"
+    },
+    {
+      "match_num": 42,
+      "round": "group",
+      "group": "I",
+      "home": "France",
+      "away": "Iraq",
+      "kickoff_utc": "2026-06-22T21:00:00Z",
+      "venue": "Lincoln Financial Field",
+      "host_city": "Philadelphia"
+    },
+    {
+      "match_num": 43,
+      "round": "group",
+      "group": "J",
+      "home": "Argentina",
+      "away": "Austria",
+      "kickoff_utc": "2026-06-22T17:00:00Z",
+      "venue": "AT&T Stadium",
+      "host_city": "Arlington"
+    },
+    {
+      "match_num": 44,
+      "round": "group",
+      "group": "J",
+      "home": "Jordan",
+      "away": "Algeria",
+      "kickoff_utc": "2026-06-23T03:00:00Z",
+      "venue": "Levi's Stadium",
+      "host_city": "Santa Clara"
+    },
+    {
+      "match_num": 45,
+      "round": "group",
+      "group": "L",
+      "home": "England",
+      "away": "Ghana",
+      "kickoff_utc": "2026-06-23T20:00:00Z",
+      "venue": "Gillette Stadium",
+      "host_city": "Foxborough"
+    },
+    {
+      "match_num": 46,
+      "round": "group",
+      "group": "L",
+      "home": "Panama",
+      "away": "Croatia",
+      "kickoff_utc": "2026-06-23T23:00:00Z",
+      "venue": "Toronto Stadium",
+      "host_city": "Toronto"
+    },
+    {
+      "match_num": 47,
+      "round": "group",
+      "group": "K",
+      "home": "Portugal",
+      "away": "Uzbekistan",
+      "kickoff_utc": "2026-06-23T17:00:00Z",
+      "venue": "NRG Stadium",
+      "host_city": "Houston"
+    },
+    {
+      "match_num": 48,
+      "round": "group",
+      "group": "K",
+      "home": "Colombia",
+      "away": "DR Congo",
+      "kickoff_utc": "2026-06-24T02:00:00Z",
+      "venue": "Estadio Akron",
+      "host_city": "Zapopan"
+    },
+    {
+      "match_num": 49,
+      "round": "group",
+      "group": "C",
+      "home": "Scotland",
+      "away": "Brazil",
+      "kickoff_utc": "2026-06-24T22:00:00Z",
+      "venue": "Hard Rock Stadium",
+      "host_city": "Miami Gardens"
+    },
+    {
+      "match_num": 50,
+      "round": "group",
+      "group": "C",
+      "home": "Morocco",
+      "away": "Haiti",
+      "kickoff_utc": "2026-06-24T22:00:00Z",
+      "venue": "Mercedes-Benz Stadium",
+      "host_city": "Atlanta"
+    },
+    {
+      "match_num": 51,
+      "round": "group",
+      "group": "B",
+      "home": "Switzerland",
+      "away": "Canada",
+      "kickoff_utc": "2026-06-24T19:00:00Z",
+      "venue": "BC Place",
+      "host_city": "Vancouver"
+    },
+    {
+      "match_num": 52,
+      "round": "group",
+      "group": "B",
+      "home": "Bosnia and Herzegovina",
+      "away": "Qatar",
+      "kickoff_utc": "2026-06-24T19:00:00Z",
+      "venue": "Lumen Field",
+      "host_city": "Seattle"
+    },
+    {
+      "match_num": 53,
+      "round": "group",
+      "group": "A",
+      "home": "Czechia",
+      "away": "Mexico",
+      "kickoff_utc": "2026-06-25T01:00:00Z",
+      "venue": "Estadio Azteca",
+      "host_city": "Mexico City"
+    },
+    {
+      "match_num": 54,
+      "round": "group",
+      "group": "A",
+      "home": "South Africa",
+      "away": "Korea Republic",
+      "kickoff_utc": "2026-06-25T01:00:00Z",
+      "venue": "Estadio BBVA",
+      "host_city": "Guadalupe"
+    },
+    {
+      "match_num": 55,
+      "round": "group",
+      "group": "E",
+      "home": "Curaçao",
+      "away": "Côte d'Ivoire",
+      "kickoff_utc": "2026-06-25T20:00:00Z",
+      "venue": "Lincoln Financial Field",
+      "host_city": "Philadelphia"
+    },
+    {
+      "match_num": 56,
+      "round": "group",
+      "group": "E",
+      "home": "Ecuador",
+      "away": "Germany",
+      "kickoff_utc": "2026-06-25T20:00:00Z",
+      "venue": "MetLife Stadium",
+      "host_city": "East Rutherford"
+    },
+    {
+      "match_num": 57,
+      "round": "group",
+      "group": "F",
+      "home": "Japan",
+      "away": "Sweden",
+      "kickoff_utc": "2026-06-25T23:00:00Z",
+      "venue": "AT&T Stadium",
+      "host_city": "Arlington"
+    },
+    {
+      "match_num": 58,
+      "round": "group",
+      "group": "F",
+      "home": "Tunisia",
+      "away": "Netherlands",
+      "kickoff_utc": "2026-06-25T23:00:00Z",
+      "venue": "Arrowhead Stadium",
+      "host_city": "Kansas City"
+    },
+    {
+      "match_num": 59,
+      "round": "group",
+      "group": "D",
+      "home": "Türkiye",
+      "away": "USA",
+      "kickoff_utc": "2026-06-26T02:00:00Z",
+      "venue": "SoFi Stadium",
+      "host_city": "Inglewood"
+    },
+    {
+      "match_num": 60,
+      "round": "group",
+      "group": "D",
+      "home": "Paraguay",
+      "away": "Australia",
+      "kickoff_utc": "2026-06-26T02:00:00Z",
+      "venue": "Levi's Stadium",
+      "host_city": "Santa Clara"
+    },
+    {
+      "match_num": 61,
+      "round": "group",
+      "group": "I",
+      "home": "Norway",
+      "away": "France",
+      "kickoff_utc": "2026-06-26T19:00:00Z",
+      "venue": "Gillette Stadium",
+      "host_city": "Foxborough"
+    },
+    {
+      "match_num": 62,
+      "round": "group",
+      "group": "I",
+      "home": "Senegal",
+      "away": "Iraq",
+      "kickoff_utc": "2026-06-26T19:00:00Z",
+      "venue": "BMO Field",
+      "host_city": "Toronto"
+    },
+    {
+      "match_num": 63,
+      "round": "group",
+      "group": "G",
+      "home": "Egypt",
+      "away": "IR Iran",
+      "kickoff_utc": "2026-06-27T03:00:00Z",
+      "venue": "Lumen Field",
+      "host_city": "Seattle"
+    },
+    {
+      "match_num": 64,
+      "round": "group",
+      "group": "G",
+      "home": "New Zealand",
+      "away": "Belgium",
+      "kickoff_utc": "2026-06-27T03:00:00Z",
+      "venue": "BC Place",
+      "host_city": "Vancouver"
+    },
+    {
+      "match_num": 65,
+      "round": "group",
+      "group": "H",
+      "home": "Cabo Verde",
+      "away": "Saudi Arabia",
+      "kickoff_utc": "2026-06-27T00:00:00Z",
+      "venue": "NRG Stadium",
+      "host_city": "Houston"
+    },
+    {
+      "match_num": 66,
+      "round": "group",
+      "group": "H",
+      "home": "Uruguay",
+      "away": "Spain",
+      "kickoff_utc": "2026-06-27T00:00:00Z",
+      "venue": "Estadio Akron",
+      "host_city": "Zapopan"
+    },
+    {
+      "match_num": 67,
+      "round": "group",
+      "group": "L",
+      "home": "Panama",
+      "away": "England",
+      "kickoff_utc": "2026-06-27T21:00:00Z",
+      "venue": "MetLife Stadium",
+      "host_city": "East Rutherford"
+    },
+    {
+      "match_num": 68,
+      "round": "group",
+      "group": "L",
+      "home": "Croatia",
+      "away": "Ghana",
+      "kickoff_utc": "2026-06-27T21:00:00Z",
+      "venue": "Lincoln Financial Field",
+      "host_city": "Philadelphia"
+    },
+    {
+      "match_num": 69,
+      "round": "group",
+      "group": "J",
+      "home": "Algeria",
+      "away": "Austria",
+      "kickoff_utc": "2026-06-28T02:00:00Z",
+      "venue": "Arrowhead Stadium",
+      "host_city": "Kansas City"
+    },
+    {
+      "match_num": 70,
+      "round": "group",
+      "group": "J",
+      "home": "Jordan",
+      "away": "Argentina",
+      "kickoff_utc": "2026-06-28T02:00:00Z",
+      "venue": "AT&T Stadium",
+      "host_city": "Arlington"
+    },
+    {
+      "match_num": 71,
+      "round": "group",
+      "group": "K",
+      "home": "Colombia",
+      "away": "Portugal",
+      "kickoff_utc": "2026-06-27T23:30:00Z",
+      "venue": "Hard Rock Stadium",
+      "host_city": "Miami Gardens"
+    },
+    {
+      "match_num": 72,
+      "round": "group",
+      "group": "K",
+      "home": "DR Congo",
+      "away": "Uzbekistan",
+      "kickoff_utc": "2026-06-27T23:30:00Z",
+      "venue": "Mercedes-Benz Stadium",
+      "host_city": "Atlanta"
+    },
+    {
+      "match_num": 73,
+      "round": "r32",
+      "kickoff_utc": "2026-06-28T19:00:00Z",
+      "venue": "SoFi Stadium",
+      "host_city": "Inglewood",
+      "home_slot": "2A",
+      "away_slot": "2B"
+    },
+    {
+      "match_num": 74,
+      "round": "r32",
+      "kickoff_utc": "2026-06-29T20:30:00Z",
+      "venue": "Gillette Stadium",
+      "host_city": "Foxborough",
+      "home_slot": "1E",
+      "away_slot": "3ABCDF"
+    },
+    {
+      "match_num": 75,
+      "round": "r32",
+      "kickoff_utc": "2026-06-30T01:00:00Z",
+      "venue": "Estadio BBVA",
+      "host_city": "Guadalupe",
+      "home_slot": "1F",
+      "away_slot": "2C"
+    },
+    {
+      "match_num": 76,
+      "round": "r32",
+      "kickoff_utc": "2026-06-29T17:00:00Z",
+      "venue": "NRG Stadium",
+      "host_city": "Houston",
+      "home_slot": "1C",
+      "away_slot": "2F"
+    },
+    {
+      "match_num": 77,
+      "round": "r32",
+      "kickoff_utc": "2026-06-30T21:00:00Z",
+      "venue": "MetLife Stadium",
+      "host_city": "East Rutherford",
+      "home_slot": "1I",
+      "away_slot": "3CDFGH"
+    },
+    {
+      "match_num": 78,
+      "round": "r32",
+      "kickoff_utc": "2026-06-30T17:00:00Z",
+      "venue": "AT&T Stadium",
+      "host_city": "Arlington",
+      "home_slot": "2E",
+      "away_slot": "2I"
+    },
+    {
+      "match_num": 79,
+      "round": "r32",
+      "kickoff_utc": "2026-07-01T01:00:00Z",
+      "venue": "Estadio Azteca",
+      "host_city": "Mexico City",
+      "home_slot": "1A",
+      "away_slot": "3CEFHI"
+    },
+    {
+      "match_num": 80,
+      "round": "r32",
+      "kickoff_utc": "2026-07-01T16:00:00Z",
+      "venue": "Mercedes-Benz Stadium",
+      "host_city": "Atlanta",
+      "home_slot": "1L",
+      "away_slot": "3EHIJK"
+    },
+    {
+      "match_num": 81,
+      "round": "r32",
+      "kickoff_utc": "2026-07-02T00:00:00Z",
+      "venue": "Levi's Stadium",
+      "host_city": "Santa Clara",
+      "home_slot": "1D",
+      "away_slot": "3BEFIJ"
+    },
+    {
+      "match_num": 82,
+      "round": "r32",
+      "kickoff_utc": "2026-07-01T20:00:00Z",
+      "venue": "Lumen Field",
+      "host_city": "Seattle",
+      "home_slot": "1G",
+      "away_slot": "3AEHIJ"
+    },
+    {
+      "match_num": 83,
+      "round": "r32",
+      "kickoff_utc": "2026-07-02T23:00:00Z",
+      "venue": "BMO Field",
+      "host_city": "Toronto",
+      "home_slot": "2K",
+      "away_slot": "2L"
+    },
+    {
+      "match_num": 84,
+      "round": "r32",
+      "kickoff_utc": "2026-07-02T19:00:00Z",
+      "venue": "SoFi Stadium",
+      "host_city": "Inglewood",
+      "home_slot": "1H",
+      "away_slot": "2J"
+    },
+    {
+      "match_num": 85,
+      "round": "r32",
+      "kickoff_utc": "2026-07-03T03:00:00Z",
+      "venue": "BC Place",
+      "host_city": "Vancouver",
+      "home_slot": "1B",
+      "away_slot": "3EFGIJ"
+    },
+    {
+      "match_num": 86,
+      "round": "r32",
+      "kickoff_utc": "2026-07-03T22:00:00Z",
+      "venue": "Hard Rock Stadium",
+      "host_city": "Miami Gardens",
+      "home_slot": "1J",
+      "away_slot": "2H"
+    },
+    {
+      "match_num": 87,
+      "round": "r32",
+      "kickoff_utc": "2026-07-04T01:30:00Z",
+      "venue": "Arrowhead Stadium",
+      "host_city": "Kansas City",
+      "home_slot": "1K",
+      "away_slot": "3DEIJL"
+    },
+    {
+      "match_num": 88,
+      "round": "r32",
+      "kickoff_utc": "2026-07-03T18:00:00Z",
+      "venue": "AT&T Stadium",
+      "host_city": "Arlington",
+      "home_slot": "2D",
+      "away_slot": "2G"
+    },
+    {
+      "match_num": 89,
+      "round": "r16",
+      "kickoff_utc": "2026-07-04T21:00:00Z",
+      "venue": "Lincoln Financial Field",
+      "host_city": "Philadelphia",
+      "home_slot": "W74",
+      "away_slot": "W77"
+    },
+    {
+      "match_num": 90,
+      "round": "r16",
+      "kickoff_utc": "2026-07-04T17:00:00Z",
+      "venue": "NRG Stadium",
+      "host_city": "Houston",
+      "home_slot": "W73",
+      "away_slot": "W75"
+    },
+    {
+      "match_num": 91,
+      "round": "r16",
+      "kickoff_utc": "2026-07-05T20:00:00Z",
+      "venue": "MetLife Stadium",
+      "host_city": "East Rutherford",
+      "home_slot": "W76",
+      "away_slot": "W78"
+    },
+    {
+      "match_num": 92,
+      "round": "r16",
+      "kickoff_utc": "2026-07-06T00:00:00Z",
+      "venue": "Estadio Azteca",
+      "host_city": "Mexico City",
+      "home_slot": "W79",
+      "away_slot": "W80"
+    },
+    {
+      "match_num": 93,
+      "round": "r16",
+      "kickoff_utc": "2026-07-06T19:00:00Z",
+      "venue": "AT&T Stadium",
+      "host_city": "Arlington",
+      "home_slot": "W83",
+      "away_slot": "W84"
+    },
+    {
+      "match_num": 94,
+      "round": "r16",
+      "kickoff_utc": "2026-07-07T00:00:00Z",
+      "venue": "Lumen Field",
+      "host_city": "Seattle",
+      "home_slot": "W81",
+      "away_slot": "W82"
+    },
+    {
+      "match_num": 95,
+      "round": "r16",
+      "kickoff_utc": "2026-07-07T16:00:00Z",
+      "venue": "Mercedes-Benz Stadium",
+      "host_city": "Atlanta",
+      "home_slot": "W86",
+      "away_slot": "W88"
+    },
+    {
+      "match_num": 96,
+      "round": "r16",
+      "kickoff_utc": "2026-07-07T20:00:00Z",
+      "venue": "BC Place",
+      "host_city": "Vancouver",
+      "home_slot": "W85",
+      "away_slot": "W87"
+    },
+    {
+      "match_num": 97,
+      "round": "qf",
+      "kickoff_utc": "2026-07-09T20:00:00Z",
+      "venue": "Gillette Stadium",
+      "host_city": "Foxborough",
+      "home_slot": "W89",
+      "away_slot": "W90"
+    },
+    {
+      "match_num": 98,
+      "round": "qf",
+      "kickoff_utc": "2026-07-10T19:00:00Z",
+      "venue": "SoFi Stadium",
+      "host_city": "Inglewood",
+      "home_slot": "W91",
+      "away_slot": "W92"
+    },
+    {
+      "match_num": 99,
+      "round": "qf",
+      "kickoff_utc": "2026-07-11T21:00:00Z",
+      "venue": "Hard Rock Stadium",
+      "host_city": "Miami Gardens",
+      "home_slot": "W93",
+      "away_slot": "W94"
+    },
+    {
+      "match_num": 100,
+      "round": "qf",
+      "kickoff_utc": "2026-07-12T01:00:00Z",
+      "venue": "Arrowhead Stadium",
+      "host_city": "Kansas City",
+      "home_slot": "W95",
+      "away_slot": "W96"
+    },
+    {
+      "match_num": 101,
+      "round": "sf",
+      "kickoff_utc": "2026-07-14T19:00:00Z",
+      "venue": "AT&T Stadium",
+      "host_city": "Arlington",
+      "home_slot": "W97",
+      "away_slot": "W98"
+    },
+    {
+      "match_num": 102,
+      "round": "sf",
+      "kickoff_utc": "2026-07-15T19:00:00Z",
+      "venue": "Mercedes-Benz Stadium",
+      "host_city": "Atlanta",
+      "home_slot": "W99",
+      "away_slot": "W100"
+    },
+    {
+      "match_num": 103,
+      "round": "third_place",
+      "kickoff_utc": "2026-07-18T21:00:00Z",
+      "venue": "Hard Rock Stadium",
+      "host_city": "Miami Gardens",
+      "home_slot": "L101",
+      "away_slot": "L102"
+    },
+    {
+      "match_num": 104,
+      "round": "final",
+      "kickoff_utc": "2026-07-19T19:00:00Z",
+      "venue": "MetLife Stadium",
+      "host_city": "East Rutherford",
+      "home_slot": "W101",
+      "away_slot": "W102"
+    }
+  ]
+}

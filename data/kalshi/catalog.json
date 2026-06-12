@@ -1,0 +1,1721 @@
+{
+  "timestamp": "2026-06-11T02:15:49.549489+00:00",
+  "events": [
+    {
+      "ticker": "KXMENWORLDCUP-26",
+      "title": "Kalshi KXMENWORLDCUP-26",
+      "market_count": 48,
+      "markets": [
+        {
+          "title": "Will Czechia win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Czechia",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Congo DR win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "DR Congo",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will the Morocco win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Morocco",
+          "probability": 0.0155,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Iraq win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Iraq",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will the Iran win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "IR Iran",
+          "probability": 0.001,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will the Canada win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Canada",
+          "probability": 0.0035,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Algeria win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Algeria",
+          "probability": 0.0015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Haiti win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Haiti",
+          "probability": 0.001,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will the Portugal win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Portugal",
+          "probability": 0.1045,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Turkey win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "T\u00fcrkiye",
+          "probability": 0.010499999999999999,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Paraguay win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Paraguay",
+          "probability": 0.0025,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Sweden win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Sweden",
+          "probability": 0.0035,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Ecuador win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Ecuador",
+          "probability": 0.0085,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Ghana win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Ghana",
+          "probability": 0.0015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Australia win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Australia",
+          "probability": 0.0015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Ivory Coast win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "C\u00f4te d'Ivoire",
+          "probability": 0.0035,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Bosnia and Herzegovina win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Bosnia and Herzegovina",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will the USA win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "USA",
+          "probability": 0.0165,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Uruguay win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Uruguay",
+          "probability": 0.010499999999999999,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Norway win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Norway",
+          "probability": 0.0245,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Scotland win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Scotland",
+          "probability": 0.0025,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the South Korea win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Korea Republic",
+          "probability": 0.0025,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Belgium win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Belgium",
+          "probability": 0.0225,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Egypt win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Egypt",
+          "probability": 0.0015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Croatia win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Croatia",
+          "probability": 0.0075,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Austria win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Austria",
+          "probability": 0.0035,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Switzerland win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Switzerland",
+          "probability": 0.0095,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Senegal win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Senegal",
+          "probability": 0.006500000000000001,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Argentina win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Argentina",
+          "probability": 0.0865,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Mexico win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Mexico",
+          "probability": 0.0195,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Colombia win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Colombia",
+          "probability": 0.0195,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Netherlands win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Netherlands",
+          "probability": 0.0485,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Brazil win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Brazil",
+          "probability": 0.0845,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Germany win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Germany",
+          "probability": 0.0555,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the England win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "England",
+          "probability": 0.1075,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Spain win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Spain",
+          "probability": 0.1765,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the Japan win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Japan",
+          "probability": 0.0165,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will the France win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "France",
+          "probability": 0.1585,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Cape Verde win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Cabo Verde",
+          "probability": 0.001,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Curacao win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Cura\u00e7ao",
+          "probability": 0.001,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will New Zealand win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "New Zealand",
+          "probability": 0.001,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Panama win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Panama",
+          "probability": 0.001,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will South Africa win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "South Africa",
+          "probability": 0.001,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will the Tunisia win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Tunisia",
+          "probability": 0.001,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Uzbekistan win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Uzbekistan",
+          "probability": 0.001,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will the Saudi Arabia win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Saudi Arabia",
+          "probability": 0.001,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Jordan win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Jordan",
+          "probability": 0.001,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Qatar win the 2026 Men's World Cup?",
+          "type": "CHAMPION",
+          "team": "Qatar",
+          "probability": 0.001,
+          "liquidity_flag": "last_price"
+        }
+      ]
+    },
+    {
+      "ticker": "KXWCROUND-26QUAR",
+      "title": "Kalshi KXWCROUND-26QUAR",
+      "market_count": 48,
+      "markets": [
+        {
+          "title": "Will Turkiye qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "T\u00fcrkiye",
+          "probability": 0.21000000000000002,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Haiti qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Haiti",
+          "probability": 0.02,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Iraq qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Iraq",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Scotland qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Scotland",
+          "probability": 0.08499999999999999,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Cape Verde qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Cabo Verde",
+          "probability": 0.015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Curacao qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Cura\u00e7ao",
+          "probability": 0.02,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Switzerland qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Switzerland",
+          "probability": 0.235,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Panama qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Panama",
+          "probability": 0.015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Bosnia and Herzegovina qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Bosnia and Herzegovina",
+          "probability": 0.055,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Morocco qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Morocco",
+          "probability": 0.20500000000000002,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Algeria qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Algeria",
+          "probability": 0.07500000000000001,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Austria qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Austria",
+          "probability": 0.11499999999999999,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Tunisia qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Tunisia",
+          "probability": 0.025,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Paraguay qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Paraguay",
+          "probability": 0.09,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Brazil qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Brazil",
+          "probability": 0.475,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Ivory Coast qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "C\u00f4te d'Ivoire",
+          "probability": 0.11499999999999999,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will USA qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "USA",
+          "probability": 0.245,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Sweden qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Sweden",
+          "probability": 0.095,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Mexico qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Mexico",
+          "probability": 0.275,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Korea Republic qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Korea Republic",
+          "probability": 0.095,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will South Africa qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "South Africa",
+          "probability": 0.035,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Uzbekistan qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Uzbekistan",
+          "probability": 0.015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Netherlands qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Netherlands",
+          "probability": 0.405,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will France qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "France",
+          "probability": 0.575,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will New Zealand qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "New Zealand",
+          "probability": 0.015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Senegal qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Senegal",
+          "probability": 0.135,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Egypt qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Egypt",
+          "probability": 0.08499999999999999,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Belgium qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Belgium",
+          "probability": 0.355,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will England qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "England",
+          "probability": 0.555,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Germany qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Germany",
+          "probability": 0.385,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Argentina qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Argentina",
+          "probability": 0.515,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Ghana qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Ghana",
+          "probability": 0.055,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Congo DR qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "DR Congo",
+          "probability": 0.045,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Uruguay qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Uruguay",
+          "probability": 0.215,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Jordan qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Jordan",
+          "probability": 0.015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Canada qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Canada",
+          "probability": 0.155,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Japan qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Japan",
+          "probability": 0.215,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Qatar qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Qatar",
+          "probability": 0.015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Australia qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Australia",
+          "probability": 0.055,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Croatia qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Croatia",
+          "probability": 0.195,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will IR Iran qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "IR Iran",
+          "probability": 0.055,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Spain qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Spain",
+          "probability": 0.595,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Czechia qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Czechia",
+          "probability": 0.08499999999999999,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Saudi Arabia qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Saudi Arabia",
+          "probability": 0.025,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Colombia qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Colombia",
+          "probability": 0.305,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Norway qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Norway",
+          "probability": 0.305,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Ecuador qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Ecuador",
+          "probability": 0.165,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Portugal qualify for FIFA World Cup Quarterfinals?",
+          "type": "REACH_QF",
+          "team": "Portugal",
+          "probability": 0.515,
+          "liquidity_flag": "bid_ask"
+        }
+      ]
+    },
+    {
+      "ticker": "KXWCROUND-26RO16",
+      "title": "Kalshi KXWCROUND-26RO16",
+      "market_count": 48,
+      "markets": [
+        {
+          "title": "Will France qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "France",
+          "probability": 0.785,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Japan qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Japan",
+          "probability": 0.385,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Jordan qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Jordan",
+          "probability": 0.035,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will South Africa qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "South Africa",
+          "probability": 0.095,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Uruguay qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Uruguay",
+          "probability": 0.375,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Paraguay qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Paraguay",
+          "probability": 0.28500000000000003,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Curacao qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Cura\u00e7ao",
+          "probability": 0.015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Sweden qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Sweden",
+          "probability": 0.20500000000000002,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Portugal qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Portugal",
+          "probability": 0.705,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Saudi Arabia qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Saudi Arabia",
+          "probability": 0.065,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Mexico qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Mexico",
+          "probability": 0.565,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Haiti qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Haiti",
+          "probability": 0.025,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Iraq qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Iraq",
+          "probability": 0.025,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Bosnia and Herzegovina qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Bosnia and Herzegovina",
+          "probability": 0.235,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Spain qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Spain",
+          "probability": 0.775,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Senegal qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Senegal",
+          "probability": 0.325,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Croatia qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Croatia",
+          "probability": 0.405,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Argentina qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Argentina",
+          "probability": 0.655,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Ivory Coast qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "C\u00f4te d'Ivoire",
+          "probability": 0.325,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Switzerland qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Switzerland",
+          "probability": 0.595,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Uzbekistan qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Uzbekistan",
+          "probability": 0.065,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will IR Iran qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "IR Iran",
+          "probability": 0.185,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Korea Republic qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Korea Republic",
+          "probability": 0.295,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Ecuador qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Ecuador",
+          "probability": 0.425,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Scotland qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Scotland",
+          "probability": 0.245,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will New Zealand qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "New Zealand",
+          "probability": 0.065,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Colombia qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Colombia",
+          "probability": 0.535,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will USA qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "USA",
+          "probability": 0.475,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Austria qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Austria",
+          "probability": 0.265,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Norway qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Norway",
+          "probability": 0.545,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Tunisia qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Tunisia",
+          "probability": 0.095,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Czechia qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Czechia",
+          "probability": 0.275,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Brazil qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Brazil",
+          "probability": 0.695,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Ghana qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Ghana",
+          "probability": 0.135,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Belgium qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Belgium",
+          "probability": 0.615,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Turkiye qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "T\u00fcrkiye",
+          "probability": 0.46499999999999997,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Netherlands qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Netherlands",
+          "probability": 0.555,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Panama qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Panama",
+          "probability": 0.08499999999999999,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Cape Verde qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Cabo Verde",
+          "probability": 0.065,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Qatar qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Qatar",
+          "probability": 0.035,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Germany qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Germany",
+          "probability": 0.695,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Egypt qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Egypt",
+          "probability": 0.28500000000000003,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Congo DR qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "DR Congo",
+          "probability": 0.095,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Australia qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Australia",
+          "probability": 0.155,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will England qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "England",
+          "probability": 0.745,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Morocco qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Morocco",
+          "probability": 0.415,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Algeria qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Algeria",
+          "probability": 0.20500000000000002,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Canada qualify for FIFA World Cup Round of 16?",
+          "type": "REACH_R16",
+          "team": "Canada",
+          "probability": 0.435,
+          "liquidity_flag": "bid_ask"
+        }
+      ]
+    },
+    {
+      "ticker": "KXWCROUND-26SEMI",
+      "title": "Kalshi KXWCROUND-26SEMI",
+      "market_count": 48,
+      "markets": [
+        {
+          "title": "Will Bosnia and Herzegovina qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Bosnia and Herzegovina",
+          "probability": 0.015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Sweden qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Sweden",
+          "probability": 0.035,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Haiti qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Haiti",
+          "probability": 0.02,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Uzbekistan qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Uzbekistan",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Congo DR qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "DR Congo",
+          "probability": 0.07,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Panama qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Panama",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Qatar qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Qatar",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Czechia qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Czechia",
+          "probability": 0.015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Colombia qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Colombia",
+          "probability": 0.14500000000000002,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Ghana qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Ghana",
+          "probability": 0.015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Paraguay qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Paraguay",
+          "probability": 0.025,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Saudi Arabia qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Saudi Arabia",
+          "probability": 0.02,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will South Africa qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "South Africa",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Tunisia qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Tunisia",
+          "probability": 0.04,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Mexico qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Mexico",
+          "probability": 0.125,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Australia qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Australia",
+          "probability": 0.02,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Scotland qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Scotland",
+          "probability": 0.025,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Curacao qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Cura\u00e7ao",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Iraq qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Iraq",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Korea Republic qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Korea Republic",
+          "probability": 0.015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Turkiye qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "T\u00fcrkiye",
+          "probability": 0.08,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Ivory Coast qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "C\u00f4te d'Ivoire",
+          "probability": 0.045,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Switzerland qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Switzerland",
+          "probability": 0.095,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Canada qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Canada",
+          "probability": 0.035,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Spain qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Spain",
+          "probability": 0.46499999999999997,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Argentina qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Argentina",
+          "probability": 0.335,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Netherlands qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Netherlands",
+          "probability": 0.195,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Norway qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Norway",
+          "probability": 0.155,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Morocco qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Morocco",
+          "probability": 0.095,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Portugal qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Portugal",
+          "probability": 0.3,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Japan qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Japan",
+          "probability": 0.08499999999999999,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Brazil qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Brazil",
+          "probability": 0.295,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Austria qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Austria",
+          "probability": 0.045,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Egypt qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Egypt",
+          "probability": 0.025,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will IR Iran qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "IR Iran",
+          "probability": 0.015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Belgium qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Belgium",
+          "probability": 0.135,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Senegal qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Senegal",
+          "probability": 0.055,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Croatia qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Croatia",
+          "probability": 0.08499999999999999,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Ecuador qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Ecuador",
+          "probability": 0.08499999999999999,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will France qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "France",
+          "probability": 0.425,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will USA qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "USA",
+          "probability": 0.10500000000000001,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Jordan qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Jordan",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will New Zealand qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "New Zealand",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Algeria qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Algeria",
+          "probability": 0.025,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will England qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "England",
+          "probability": 0.355,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Germany qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Germany",
+          "probability": 0.225,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Uruguay qualify for FIFA World Cup Semifinals?",
+          "type": "REACH_SEMI",
+          "team": "Uruguay",
+          "probability": 0.07500000000000001,
+          "liquidity_flag": "bid_ask"
+        }
+      ]
+    },
+    {
+      "ticker": "KXWCROUND-26FINAL",
+      "title": "Kalshi KXWCROUND-26FINAL",
+      "market_count": 48,
+      "markets": [
+        {
+          "title": "Will Qatar qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Qatar",
+          "probability": 0.04,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Czechia qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Czechia",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Bosnia and Herzegovina qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Bosnia and Herzegovina",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Panama qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Panama",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Tunisia qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Tunisia",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Congo DR qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "DR Congo",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Cape Verde qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Cabo Verde",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Uzbekistan qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Uzbekistan",
+          "probability": 0.04,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Sweden qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Sweden",
+          "probability": 0.015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Canada qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Canada",
+          "probability": 0.015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Croatia qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Croatia",
+          "probability": 0.035,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Ecuador qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Ecuador",
+          "probability": 0.025,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Ghana qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Ghana",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Jordan qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Jordan",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Korea Republic qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Korea Republic",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will South Africa qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "South Africa",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Paraguay qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Paraguay",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Mexico qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Mexico",
+          "probability": 0.045,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Ivory Coast qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "C\u00f4te d'Ivoire",
+          "probability": 0.015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will France qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "France",
+          "probability": 0.265,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will IR Iran qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "IR Iran",
+          "probability": 0.02,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Austria qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Austria",
+          "probability": 0.015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Norway qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Norway",
+          "probability": 0.07500000000000001,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will USA qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "USA",
+          "probability": 0.035,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Morocco qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Morocco",
+          "probability": 0.05,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Germany qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Germany",
+          "probability": 0.11499999999999999,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Colombia qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Colombia",
+          "probability": 0.060000000000000005,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Australia qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Australia",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Scotland qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Scotland",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Curacao qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Cura\u00e7ao",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Switzerland qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Switzerland",
+          "probability": 0.025,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Haiti qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Haiti",
+          "probability": 0.02,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Netherlands qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Netherlands",
+          "probability": 0.11499999999999999,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Spain qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Spain",
+          "probability": 0.295,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Japan qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Japan",
+          "probability": 0.035,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Uruguay qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Uruguay",
+          "probability": 0.02,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Turkiye qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "T\u00fcrkiye",
+          "probability": 0.035,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will England qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "England",
+          "probability": 0.215,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Argentina qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Argentina",
+          "probability": 0.185,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Belgium qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Belgium",
+          "probability": 0.065,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Portugal qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Portugal",
+          "probability": 0.175,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Brazil qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Brazil",
+          "probability": 0.175,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will New Zealand qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "New Zealand",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Iraq qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Iraq",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Egypt qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Egypt",
+          "probability": 0.02,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Senegal qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Senegal",
+          "probability": 0.015,
+          "liquidity_flag": "bid_ask"
+        },
+        {
+          "title": "Will Saudi Arabia qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Saudi Arabia",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        },
+        {
+          "title": "Will Algeria qualify for FIFA World Cup Final?",
+          "type": "REACH_FINAL",
+          "team": "Algeria",
+          "probability": 0.01,
+          "liquidity_flag": "last_price"
+        }
+      ]
+    },
+    {
+      "ticker": "KXWCGROUPWINNER-26",
+      "title": "Kalshi KXWCGROUPWINNER-26",
+      "market_count": 12,
+      "markets": []
+    }
+  ],
+  "total_events": 6,
+  "total_markets": 252
+}

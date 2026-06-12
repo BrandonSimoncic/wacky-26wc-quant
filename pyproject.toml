@@ -1,0 +1,26 @@
+[project]
+name = "wc26-top8"
+version = "0.1.0"
+description = "Predict the 8 quarterfinalists of the 2026 FIFA World Cup — Elo + GBM match model, 20k Monte Carlo, Kalshi market ensemble"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "httpx>=0.28.1",
+    "matplotlib>=3.10.9",
+    "pandas>=3.0.3",
+    "pyarrow>=24.0.0",
+    "pyyaml>=6.0.3",
+    "requests>=2.34.2",
+    "scikit-learn>=1.9.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]
+
+[tool.pytest.ini_options]
+markers = [
+    "unit: unit tests (network-free, fast)",
+    "integration: integration tests",
+]

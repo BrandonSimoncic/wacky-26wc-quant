@@ -1,0 +1,153 @@
+row_type,match_num,round,group,home,away,kickoff_utc,host_city,venue,altitude_m,temp_c,humidity,heat_index,is_afternoon,local_hour,is_forecast,fetched_at,team,heat_exposure,altitude_games,home_norm_c,home_norm_source,climate_mismatch
+fixture,1,group,A,Mexico,South Africa,2026-06-11T19:00:00Z,Mexico City,Estadio Azteca,2240,23.2,60.0,23.2,1,13,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,2,group,A,Korea Republic,Czechia,2026-06-12T02:00:00Z,Zapopan,Estadio Akron,1566,24.2,61.0,24.2,0,20,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,3,group,B,Canada,Bosnia and Herzegovina,2026-06-12T19:00:00Z,Toronto,BMO Field,76,26.3,44.0,26.3,1,15,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,4,group,D,USA,Paraguay,2026-06-13T01:00:00Z,Inglewood,SoFi Stadium,38,23.3,55.0,23.3,0,18,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,5,group,C,Haiti,Scotland,2026-06-14T01:00:00Z,Foxborough,Gillette Stadium,40,30.8,31.0,29.6,0,21,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,6,group,D,Australia,Türkiye,2026-06-14T04:00:00Z,Vancouver,BC Place,70,23.4,46.0,23.4,0,21,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,7,group,C,Brazil,Morocco,2026-06-13T22:00:00Z,East Rutherford,MetLife Stadium,2,31.7,24.0,29.9,0,18,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,8,group,B,Qatar,Switzerland,2026-06-13T19:00:00Z,Santa Clara,Levi's Stadium,20,33.2,16.0,30.9,1,12,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,9,group,E,Côte d'Ivoire,Ecuador,2026-06-14T23:00:00Z,Philadelphia,Lincoln Financial Field,12,31.2,37.0,30.7,0,19,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,10,group,E,Germany,Curaçao,2026-06-14T17:00:00Z,Houston,NRG Stadium,15,31.7,55.0,35.0,1,12,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,11,group,F,Netherlands,Japan,2026-06-14T20:00:00Z,Arlington,AT&T Stadium,190,33.9,44.0,36.3,1,15,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,12,group,F,Sweden,Tunisia,2026-06-15T02:00:00Z,Guadalupe,Estadio BBVA,538,33.0,49.0,36.0,0,20,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,13,group,H,Saudi Arabia,Uruguay,2026-06-15T22:00:00Z,Miami Gardens,Hard Rock Stadium,2,31.4,51.0,33.5,0,18,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,14,group,H,Spain,Cabo Verde,2026-06-15T16:00:00Z,Atlanta,Mercedes-Benz Stadium,320,31.4,46.0,32.5,1,12,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,15,group,G,IR Iran,New Zealand,2026-06-16T01:00:00Z,Inglewood,SoFi Stadium,38,23.5,52.0,23.5,0,18,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,16,group,G,Belgium,Egypt,2026-06-15T19:00:00Z,Seattle,Lumen Field,52,28.5,30.0,27.5,1,12,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,17,group,I,France,Senegal,2026-06-16T19:00:00Z,East Rutherford,MetLife Stadium,2,17.9,91.0,17.9,1,15,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,18,group,I,Iraq,Norway,2026-06-16T22:00:00Z,Foxborough,Gillette Stadium,40,16.1,88.0,16.1,0,18,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,19,group,J,Argentina,Algeria,2026-06-17T01:00:00Z,Kansas City,Arrowhead Stadium,270,14.4,97.0,14.4,0,20,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,20,group,J,Austria,Jordan,2026-06-17T04:00:00Z,Santa Clara,Levi's Stadium,20,33.5,19.0,31.4,0,21,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,21,group,L,Ghana,Panama,2026-06-17T23:00:00Z,Toronto,Toronto Stadium,76,19.2,54.0,19.2,0,19,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,22,group,L,England,Croatia,2026-06-17T20:00:00Z,Arlington,AT&T Stadium,190,27.3,62.0,28.6,1,15,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,23,group,K,Portugal,DR Congo,2026-06-17T17:00:00Z,Houston,NRG Stadium,15,29.4,71.0,33.8,1,12,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,24,group,K,Uzbekistan,Colombia,2026-06-18T02:00:00Z,Mexico City,Estadio Azteca,2240,20.2,68.0,20.2,0,20,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,25,group,A,Czechia,South Africa,2026-06-18T16:00:00Z,Atlanta,Mercedes-Benz Stadium,320,22.1,84.0,22.1,1,12,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,26,group,B,Switzerland,Bosnia and Herzegovina,2026-06-18T19:00:00Z,Inglewood,SoFi Stadium,38,24.6,52.0,24.6,1,12,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,27,group,B,Canada,Qatar,2026-06-18T22:00:00Z,Vancouver,BC Place,70,19.1,53.0,19.1,1,15,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,28,group,A,Mexico,Korea Republic,2026-06-19T01:00:00Z,Zapopan,Estadio Akron,1566,24.4,55.0,24.4,0,19,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,29,group,C,Brazil,Haiti,2026-06-20T00:30:00Z,Philadelphia,Lincoln Financial Field,12,26.0,37.0,26.0,0,20,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,30,group,C,Scotland,Morocco,2026-06-19T22:00:00Z,Foxborough,Gillette Stadium,40,23.8,42.0,23.8,0,18,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,31,group,D,Türkiye,Paraguay,2026-06-20T03:00:00Z,Santa Clara,Levi's Stadium,20,28.0,28.0,27.0,0,20,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,32,group,D,USA,Australia,2026-06-19T19:00:00Z,Seattle,Lumen Field,52,25.1,34.0,25.1,1,12,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,33,group,E,Germany,Côte d'Ivoire,2026-06-20T20:00:00Z,Toronto,BMO Field,76,21.2,47.0,21.2,1,16,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,34,group,E,Ecuador,Curaçao,2026-06-21T00:00:00Z,Kansas City,Arrowhead Stadium,270,23.8,87.0,23.8,0,19,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,35,group,F,Netherlands,Sweden,2026-06-20T17:00:00Z,Houston,NRG Stadium,15,32.1,56.0,36.1,1,12,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,36,group,F,Tunisia,Japan,2026-06-21T04:00:00Z,Guadalupe,Estadio BBVA,538,32.4,45.0,33.9,0,22,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,37,group,H,Uruguay,Cabo Verde,2026-06-21T22:00:00Z,Miami Gardens,Hard Rock Stadium,2,31.6,56.0,35.1,0,18,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,38,group,H,Spain,Saudi Arabia,2026-06-21T16:00:00Z,Atlanta,Mercedes-Benz Stadium,320,22.1,83.0,22.1,1,12,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,39,group,G,Belgium,IR Iran,2026-06-21T19:00:00Z,Inglewood,SoFi Stadium,38,19.2,60.0,19.2,1,12,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,40,group,G,New Zealand,Egypt,2026-06-22T01:00:00Z,Vancouver,BC Place,70,15.7,64.0,15.7,0,18,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,41,group,I,Norway,Senegal,2026-06-23T00:00:00Z,East Rutherford,MetLife Stadium,2,28.3,26.0,27.1,0,20,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,42,group,I,France,Iraq,2026-06-22T21:00:00Z,Philadelphia,Lincoln Financial Field,12,28.6,33.0,27.7,0,17,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,43,group,J,Argentina,Austria,2026-06-22T17:00:00Z,Arlington,AT&T Stadium,190,30.0,59.0,32.6,1,12,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,44,group,J,Jordan,Algeria,2026-06-23T03:00:00Z,Santa Clara,Levi's Stadium,20,31.0,19.0,29.0,0,20,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,45,group,L,England,Ghana,2026-06-23T20:00:00Z,Foxborough,Gillette Stadium,40,27.3,28.0,26.5,1,16,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,46,group,L,Panama,Croatia,2026-06-23T23:00:00Z,Toronto,Toronto Stadium,76,24.5,38.0,24.5,0,19,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,47,group,K,Portugal,Uzbekistan,2026-06-23T17:00:00Z,Houston,NRG Stadium,15,23.9,93.0,23.9,1,12,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,48,group,K,Colombia,DR Congo,2026-06-24T02:00:00Z,Zapopan,Estadio Akron,1566,22.6,66.0,22.6,0,20,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,49,group,C,Scotland,Brazil,2026-06-24T22:00:00Z,Miami Gardens,Hard Rock Stadium,2,31.0,56.0,33.9,0,18,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,50,group,C,Morocco,Haiti,2026-06-24T22:00:00Z,Atlanta,Mercedes-Benz Stadium,320,32.5,43.0,33.6,0,18,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,51,group,B,Switzerland,Canada,2026-06-24T19:00:00Z,Vancouver,BC Place,70,20.0,52.0,20.0,1,12,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,52,group,B,Bosnia and Herzegovina,Qatar,2026-06-24T19:00:00Z,Seattle,Lumen Field,52,23.7,35.0,23.7,1,12,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,53,group,A,Czechia,Mexico,2026-06-25T01:00:00Z,Mexico City,Estadio Azteca,2240,20.8,36.0,20.8,0,19,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,54,group,A,South Africa,Korea Republic,2026-06-25T01:00:00Z,Guadalupe,Estadio BBVA,538,30.9,41.0,30.9,0,19,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,55,group,E,Curaçao,Côte d'Ivoire,2026-06-25T20:00:00Z,Philadelphia,Lincoln Financial Field,12,32.2,36.0,31.9,1,16,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,56,group,E,Ecuador,Germany,2026-06-25T20:00:00Z,East Rutherford,MetLife Stadium,2,28.3,60.0,29.9,1,16,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,57,group,F,Japan,Sweden,2026-06-25T23:00:00Z,Arlington,AT&T Stadium,190,35.7,34.0,36.7,0,18,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,58,group,F,Tunisia,Netherlands,2026-06-25T23:00:00Z,Kansas City,Arrowhead Stadium,270,25.4,57.0,25.4,0,18,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,59,group,D,Türkiye,USA,2026-06-26T02:00:00Z,Inglewood,SoFi Stadium,38,25.0,60.0,25.0,0,19,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,60,group,D,Paraguay,Australia,2026-06-26T02:00:00Z,Santa Clara,Levi's Stadium,20,25.0,60.0,25.0,0,19,True,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,61,group,I,Norway,France,2026-06-26T19:00:00Z,Foxborough,Gillette Stadium,40,20.9,73.6,20.9,1,14,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,62,group,I,Senegal,Iraq,2026-06-26T19:00:00Z,Toronto,BMO Field,76,20.4,71.2,20.4,1,14,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,63,group,G,Egypt,IR Iran,2026-06-27T03:00:00Z,Seattle,Lumen Field,52,17.6,68.4,17.6,0,19,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,64,group,G,New Zealand,Belgium,2026-06-27T03:00:00Z,Vancouver,BC Place,70,17.5,73.4,17.5,0,19,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,65,group,H,Cabo Verde,Saudi Arabia,2026-06-27T00:00:00Z,Houston,NRG Stadium,15,28.6,72.9,32.4,0,18,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,66,group,H,Uruguay,Spain,2026-06-27T00:00:00Z,Zapopan,Estadio Akron,1566,22.0,71.7,22.0,0,17,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,67,group,L,Panama,England,2026-06-27T21:00:00Z,East Rutherford,MetLife Stadium,2,22.7,72.2,22.7,1,16,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,68,group,L,Croatia,Ghana,2026-06-27T21:00:00Z,Philadelphia,Lincoln Financial Field,12,23.6,68.3,23.6,1,16,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,69,group,J,Algeria,Austria,2026-06-28T02:00:00Z,Kansas City,Arrowhead Stadium,270,25.6,65.7,25.6,0,20,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,70,group,J,Jordan,Argentina,2026-06-28T02:00:00Z,Arlington,AT&T Stadium,190,29.8,56.8,31.9,0,20,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,71,group,K,Colombia,Portugal,2026-06-27T23:30:00Z,Miami Gardens,Hard Rock Stadium,2,27.6,79.1,31.0,0,18,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,72,group,K,DR Congo,Uzbekistan,2026-06-27T23:30:00Z,Atlanta,Mercedes-Benz Stadium,320,25.7,70.4,25.7,0,17,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,73,r32,,,,2026-06-28T19:00:00Z,Inglewood,SoFi Stadium,38,22.4,59.5,22.4,1,11,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,74,r32,,,,2026-06-29T20:30:00Z,Foxborough,Gillette Stadium,40,20.9,73.6,20.9,1,15,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,75,r32,,,,2026-06-30T01:00:00Z,Guadalupe,Estadio BBVA,538,27.9,60.1,29.3,0,18,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,76,r32,,,,2026-06-29T17:00:00Z,Houston,NRG Stadium,15,28.6,72.9,32.4,1,11,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,77,r32,,,,2026-06-30T21:00:00Z,East Rutherford,MetLife Stadium,2,22.7,72.2,22.7,1,16,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,78,r32,,,,2026-06-30T17:00:00Z,Arlington,AT&T Stadium,190,29.8,56.8,31.9,1,11,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,79,r32,,,,2026-07-01T01:00:00Z,Mexico City,Estadio Azteca,2240,17.1,72.6,17.1,0,18,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,80,r32,,,,2026-07-01T16:00:00Z,Atlanta,Mercedes-Benz Stadium,320,25.7,70.4,25.7,0,10,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,81,r32,,,,2026-07-02T00:00:00Z,Santa Clara,Levi's Stadium,20,19.1,64.4,19.1,1,16,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,82,r32,,,,2026-07-01T20:00:00Z,Seattle,Lumen Field,52,17.6,68.4,17.6,1,12,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,83,r32,,,,2026-07-02T23:00:00Z,Toronto,BMO Field,76,20.4,71.2,20.4,0,18,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,84,r32,,,,2026-07-02T19:00:00Z,Inglewood,SoFi Stadium,38,22.4,59.5,22.4,1,11,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,85,r32,,,,2026-07-03T03:00:00Z,Vancouver,BC Place,70,17.5,73.4,17.5,0,19,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,86,r32,,,,2026-07-03T22:00:00Z,Miami Gardens,Hard Rock Stadium,2,27.6,79.1,31.0,0,17,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,87,r32,,,,2026-07-04T01:30:00Z,Kansas City,Arrowhead Stadium,270,25.6,65.7,25.6,0,19,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,88,r32,,,,2026-07-03T18:00:00Z,Arlington,AT&T Stadium,190,29.8,56.8,31.9,1,12,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,89,r16,,,,2026-07-04T21:00:00Z,Philadelphia,Lincoln Financial Field,12,23.6,68.3,23.6,1,16,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,90,r16,,,,2026-07-04T17:00:00Z,Houston,NRG Stadium,15,28.6,72.9,32.4,1,11,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,91,r16,,,,2026-07-05T20:00:00Z,East Rutherford,MetLife Stadium,2,22.7,72.2,22.7,1,15,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,92,r16,,,,2026-07-06T00:00:00Z,Mexico City,Estadio Azteca,2240,17.1,72.6,17.1,0,17,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,93,r16,,,,2026-07-06T19:00:00Z,Arlington,AT&T Stadium,190,29.8,56.8,31.9,1,13,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,94,r16,,,,2026-07-07T00:00:00Z,Seattle,Lumen Field,52,17.6,68.4,17.6,1,16,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,95,r16,,,,2026-07-07T16:00:00Z,Atlanta,Mercedes-Benz Stadium,320,25.7,70.4,25.7,0,10,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,96,r16,,,,2026-07-07T20:00:00Z,Vancouver,BC Place,70,17.5,73.4,17.5,1,12,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,97,qf,,,,2026-07-09T20:00:00Z,Foxborough,Gillette Stadium,40,20.9,73.6,20.9,1,15,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,98,qf,,,,2026-07-10T19:00:00Z,Inglewood,SoFi Stadium,38,22.4,59.5,22.4,1,11,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,99,qf,,,,2026-07-11T21:00:00Z,Miami Gardens,Hard Rock Stadium,2,27.6,79.1,31.0,1,16,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,100,qf,,,,2026-07-12T01:00:00Z,Kansas City,Arrowhead Stadium,270,25.6,65.7,25.6,0,19,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,101,sf,,,,2026-07-14T19:00:00Z,Arlington,AT&T Stadium,190,29.8,56.8,31.9,1,13,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,102,sf,,,,2026-07-15T19:00:00Z,Atlanta,Mercedes-Benz Stadium,320,25.7,70.4,25.7,1,13,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,103,third_place,,,,2026-07-18T21:00:00Z,Miami Gardens,Hard Rock Stadium,2,27.6,79.1,31.0,1,16,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+fixture,104,final,,,,2026-07-19T19:00:00Z,East Rutherford,MetLife Stadium,2,22.7,72.2,22.7,1,14,False,2026-06-11T02:15:49.595716+00:00,,,,,,
+team,,,J,,,,,,,,,,,,,,Algeria,23.0,0,28.0,lookup,-5.0
+team,,,J,,,,,,,,,,,,,,Argentina,27.88,0,13.0,lookup,14.88
+team,,,D,,,,,,,,,,,,,,Australia,24.65,0,13.0,lookup,11.65
+team,,,J,,,,,,,,,,,,,,Austria,30.55,0,20.0,lookup,10.55
+team,,,G,,,,,,,,,,,,,,Belgium,22.18,0,17.0,lookup,5.18
+team,,,B,,,,,,,,,,,,,,Bosnia and Herzegovina,24.87,0,22.0,lookup,2.87
+team,,,C,,,,,,,,,,,,,,Brazil,29.93,0,25.0,lookup,4.93
+team,,,H,,,,,,,,,,,,,,Cabo Verde,33.12,0,24.0,lookup,9.12
+team,,,B,,,,,,,,,,,,,,Canada,21.8,0,21.0,lookup,0.8
+team,,,K,,,,,,,,,,,,,,Colombia,24.6,2,26.0,lookup,-1.4
+team,,,L,,,,,,,,,,,,,,Croatia,25.78,0,23.0,lookup,2.78
+team,,,E,,,,,,,,,,,,,,Curaçao,31.52,0,31.0,lookup,0.52
+team,,,A,,,,,,,,,,,,,,Czechia,22.3,2,19.0,lookup,3.3
+team,,,E,,,,,,,,,,,,,,Côte d'Ivoire,27.38,0,27.0,lookup,0.38
+team,,,K,,,,,,,,,,,,,,DR Congo,28.97,1,26.0,lookup,2.97
+team,,,E,,,,,,,,,,,,,,Ecuador,28.57,0,20.0,lookup,8.57
+team,,,G,,,,,,,,,,,,,,Egypt,22.08,0,34.0,lookup,-11.92
+team,,,L,,,,,,,,,,,,,,England,25.93,0,16.0,lookup,9.93
+team,,,I,,,,,,,,,,,,,,France,21.06,0,20.0,lookup,1.06
+team,,,E,,,,,,,,,,,,,,Germany,28.7,0,18.0,lookup,10.7
+team,,,L,,,,,,,,,,,,,,Ghana,23.88,0,27.0,lookup,-3.12
+team,,,C,,,,,,,,,,,,,,Haiti,29.73,0,30.0,lookup,-0.27
+team,,,G,,,,,,,,,,,,,,IR Iran,19.88,0,30.0,lookup,-10.12
+team,,,I,,,,,,,,,,,,,,Iraq,21.15,0,38.0,lookup,-16.85
+team,,,F,,,,,,,,,,,,,,Japan,35.8,0,22.0,lookup,13.8
+team,,,J,,,,,,,,,,,,,,Jordan,30.77,0,30.0,lookup,0.77
+team,,,A,,,,,,,,,,,,,,Korea Republic,26.5,2,22.0,lookup,4.5
+team,,,A,,,,,,,,,,,,,,Mexico,22.9,3,28.0,lookup,-5.1
+team,,,C,,,,,,,,,,,,,,Morocco,29.1,0,24.0,lookup,5.1
+team,,,F,,,,,,,,,,,,,,Netherlands,34.04,0,17.0,lookup,17.04
+team,,,G,,,,,,,,,,,,,,New Zealand,18.9,0,11.0,lookup,7.9
+team,,,I,,,,,,,,,,,,,,Norway,21.25,0,15.0,lookup,6.25
+team,,,L,,,,,,,,,,,,,,Panama,22.27,0,30.0,lookup,-7.73
+team,,,D,,,,,,,,,,,,,,Paraguay,25.1,0,18.0,lookup,7.1
+team,,,K,,,,,,,,,,,,,,Portugal,29.28,0,22.0,lookup,7.28
+team,,,B,,,,,,,,,,,,,,Qatar,24.57,0,38.0,lookup,-13.43
+team,,,H,,,,,,,,,,,,,,Saudi Arabia,27.52,0,38.0,lookup,-10.48
+team,,,C,,,,,,,,,,,,,,Scotland,29.1,0,14.0,lookup,15.1
+team,,,I,,,,,,,,,,,,,,Senegal,20.74,0,28.0,lookup,-7.26
+team,,,A,,,,,,,,,,,,,,South Africa,24.3,1,16.0,lookup,8.3
+team,,,H,,,,,,,,,,,,,,Spain,26.24,1,24.0,lookup,2.24
+team,,,F,,,,,,,,,,,,,,Sweden,36.23,0,18.0,lookup,18.23
+team,,,B,,,,,,,,,,,,,,Switzerland,25.17,0,17.0,lookup,8.17
+team,,,F,,,,,,,,,,,,,,Tunisia,31.77,0,28.0,lookup,3.77
+team,,,D,,,,,,,,,,,,,,Türkiye,25.13,0,25.0,lookup,0.13
+team,,,D,,,,,,,,,,,,,,USA,24.62,0,27.0,lookup,-2.38
+team,,,H,,,,,,,,,,,,,,Uruguay,30.2,1,12.0,lookup,18.2
+team,,,K,,,,,,,,,,,,,,Uzbekistan,23.43,1,28.0,lookup,-4.57
